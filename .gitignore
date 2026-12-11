@@ -10,3 +10,6 @@
 
 # Python bytecode from running the superselect tool and its tests
 __pycache__/
+
+/.direnv/
+/.envrc.local

@@ -2,10 +2,11 @@
 /result
 /result-*
 
-# Project-scope skill installs from `nix develop`'s startup hooks; the
-# skills' preferences files beside them are the project's own.
+# Project-scope skill installs from `.agents/skills.yaml` reconciliation;
+# the skills' preferences files beside them are the project's own.
 /.agents/skills/*
 !/.agents/skills/*.preferences.md
+/.agents/skills.json
 /.claude/skills/
 
 # Python bytecode from running the superselect tool and its tests
